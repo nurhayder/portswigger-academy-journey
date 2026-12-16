@@ -46,4 +46,19 @@ Inspected the HTML source of a blog post and found Carlos's UUID in the author l
 ### Step 6: Use Burp Repeater
 
 Sent Wiener's original account request using Burp Repeater and received an HTTP 200 OK response.
+## Screenshots
 
+### 1. Screenshot
+![Screenshot 1](./1.png)
+
+### 2. Screenshot
+![Screenshot 2](./2.png)
+
+### 3. Screenshot
+![Screenshot 3](./3.png)
+
+### 4. Screenshot
+![Screenshot 4](./4.png)
+
+### 5. Screenshot
+![Screenshot 5](./5.png)
